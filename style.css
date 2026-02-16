@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+  text-align: center;
+}
+
+h1 {
+  color: #ff4d88;
+}
+
+.subtitle {
+  color: #aa336a;
+  margin-bottom: 20px;
+}
+
+/* CALENDARIO */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.day {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 15px 5px;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.day:hover {
+  background: #ffe0ec;
+}
+
+.day strong {
+  display: block;
+}
+
+/* CORAZÓN */
+.heart {
+  position: absolute;
+  bottom: 5px;
+  right: 8px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  width: 320px;
+  margin: 20% auto;
+}
+
+textarea {
+  width: 100%;
+  height: 90px;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#save {
+  background: #ff4d88;
+  color: #ffffff;
+}
+
+#close {
+  background: #eeeeee;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .calendar {
+    gap: 6px;
+  }
+
+  .day {
+    padding: 10px 4px;
+    font-size: 14px;
+  }
+
+  .modal-content {
+    width: 90%;
+    margin: 40% auto;
+  }
+}
